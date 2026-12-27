@@ -59,6 +59,6 @@ Para publicar sem GitHub, abra https://app.netlify.com/drop e arraste apenas a p
 - Menu móvel e ano do rodapé: `public/assets/js/main.js`.
 - Foto profissional: `public/assets/img/claudia-freitas.png` (mesma imagem da prévia anterior; não foi modificada).
 - WhatsApp Business: 5548996065206.
-- Antes de publicar, confirme as informações profissionais e revise a disponibilidade das modalidades de atendimento. A página usa Psicopedagogia como área de formação e identifica a colação prevista para março de 2027; atualize a descrição após a colação.
+- Antes de publicar, confirme as informações profissionais e revise a disponibilidade das modalidades de atendimento. A página destaca as pós-graduações concluídas em Neuropsicopedagogia, Psicopedagogia e Psicomotricidade; revise as informações de formação quando houver novas titulações.
 - Não há formulário, análise de tráfego ou coleta de dados no código. Os botões abrem o WhatsApp ou Instagram. Não inclua dados de pacientes, documentos pessoais ou credenciais no repositório.
 - O endereço desejado ainda não foi reservado. O repositório já existe; a publicação depende de sua integração com o Netlify.
