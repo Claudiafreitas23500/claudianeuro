@@ -31,3 +31,12 @@ mobile.addEventListener('change', syncMenu);
 syncMenu();
 
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+const galleryButtons = document.querySelectorAll('.mini button');
+const galleryImage = document.querySelector('#maior');
+galleryButtons.forEach(button => button.addEventListener('click', () => {
+  const thumbnail = button.querySelector('img');
+  galleryImage.src = thumbnail.src;
+  galleryImage.alt = thumbnail.alt;
+  galleryButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+}));
