@@ -1,4 +1,4 @@
-# Cláudia Neuro
+# Claudia Neuro
 
 Site estático profissional, responsivo, em HTML, CSS e JavaScript puro. Não requer instalação, dependências, banco de dados, tokens ou processo de build.
 
