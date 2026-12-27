@@ -1,0 +1,1 @@
+const fotos=document.querySelectorAll('.mini button'), maior=document.querySelector('#maior');fotos.forEach(b=>b.addEventListener('click',()=>{const img=b.querySelector('img');maior.src=img.src;maior.alt=img.alt;fotos.forEach(f=>f.setAttribute('aria-pressed',String(f===b)))}));
