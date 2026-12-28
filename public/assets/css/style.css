@@ -16,3 +16,7 @@
 #onde .endereco{margin-top:12px;font-size:14px}
 .local-links{display:flex;flex-wrap:wrap;align-items:center;gap:13px;margin-top:16px}
 @media(min-width:801px) and (max-width:1040px){nav{gap:11px;justify-content:flex-end}.header-inner{gap:15px}.wordmark{font-size:25px}.hero-inner{gap:35px}}
+
+#arvore svg{display:block;width:clamp(126px,12.075vw,178.5px);height:auto}
+#arvore{justify-self:start;width:fit-content;margin-bottom:4px}
+@media(max-width:800px){#arvore{justify-self:center;transform:translateX(max(-17vw,-110px));margin-bottom:-4px}}
