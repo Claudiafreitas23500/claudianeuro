@@ -40,3 +40,20 @@ galleryButtons.forEach(button => button.addEventListener('click', () => {
   galleryImage.alt = thumbnail.alt;
   galleryButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
 }));
+
+;
+(()=>{
+const tree=document.getElementById('arvore'),word=document.getElementById('aprender');
+function centerTree(){
+ tree.style.transform='none';
+ const a=tree.getBoundingClientRect(),b=word.getBoundingClientRect();
+ tree.style.transform='translateX('+(b.left+b.width/2-a.left-a.width/2)+'px)';
+}
+centerTree();
+window.addEventListener('resize',centerTree);
+window.addEventListener('load',centerTree);
+document.fonts.ready.then(centerTree);
+const observer=new ResizeObserver(centerTree);
+observer.observe(word.parentElement);
+observer.observe(tree);
+})();
